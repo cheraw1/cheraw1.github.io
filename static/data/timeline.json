@@ -1,0 +1,26 @@
+[
+  {
+    "id": "confirm-campus",
+    "icon": "📍",
+    "title": "确认专业与校区",
+    "description": "根据录取信息确认就读校区与地址；具体以录取通知书和学校通知为准。",
+    "link": "campus.html",
+    "status": "2026官方信息"
+  },
+  {
+    "id": "prepare-materials",
+    "icon": "📋",
+    "title": "准备报到材料",
+    "description": "报到材料、缴费方式与具体时间尚以当年入学通知为准，可先保存清单。",
+    "link": "registration.html",
+    "status": "待官方发布"
+  },
+  {
+    "id": "plan-route",
+    "icon": "🚆",
+    "title": "规划到校路线",
+    "description": "按校区安排交通与住宿，出发前再次核对报到地点和时间。",
+    "link": "article.html?id=1",
+    "status": "子璇学长等经验"
+  }
+]

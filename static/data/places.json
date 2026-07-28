@@ -1,0 +1,140 @@
+{
+  "lastUpdated": "2026-07-28",
+  "places": [
+    {
+      "id": "hechuan-campus",
+      "name": "合川校区",
+      "category": "校区",
+      "campus": "合川校区",
+      "description": "学校办学地址：重庆市合川区假日大道1号。到校前请以录取通知书和学校通知确认报到校区。",
+      "status": "2026官方信息",
+      "applicableYear": "2026",
+      "verifiedAt": "2026-07-28",
+      "sourceTitle": "重庆移通学院招生网：联系我们",
+      "sourceUrl": "https://www.cqytu.com/lxwm/"
+    },
+    {
+      "id": "qijiang-campus",
+      "name": "綦江校区",
+      "category": "校区",
+      "campus": "綦江校区",
+      "description": "学校办学地址：重庆市綦江区登瀛大道36号。到校前请以录取通知书和学校通知确认报到校区。",
+      "status": "2026官方信息",
+      "applicableYear": "2026",
+      "verifiedAt": "2026-07-28",
+      "sourceTitle": "重庆移通学院招生网：联系我们",
+      "sourceUrl": "https://www.cqytu.com/lxwm/"
+    },
+    {
+      "id": "hechuan-library",
+      "name": "合川校区图书馆",
+      "category": "学习服务",
+      "campus": "合川校区",
+      "description": "正常教学期间可作为自习与借阅场所使用；不同楼层、考试周和节假日的开放安排可能调整，请以现场和学校通知为准。",
+      "hours": "通常约08:00—22:00",
+      "status": "子璇学长等经验",
+      "applicableYear": "通用",
+      "verifiedAt": "2026-07-15",
+      "sourceTitle": "子璇学长等学生团队日常使用经验整理"
+    },
+    {
+      "id": "hechuan-wenfeng",
+      "name": "文峰食堂",
+      "category": "餐饮",
+      "campus": "合川校区",
+      "description": "合川校区常见食堂之一。餐饮窗口、营业时间和支付方式可能调整，以现场公示为准。",
+      "status": "子璇学长等经验",
+      "applicableYear": "通用",
+      "verifiedAt": "2026-07-15",
+      "sourceTitle": "子璇学长等学生团队实地经验整理"
+    },
+    {
+      "id": "hechuan-sanjiang",
+      "name": "三江食堂",
+      "category": "餐饮",
+      "campus": "合川校区",
+      "description": "合川校区常见食堂之一，靠近教学区域。餐饮窗口、营业时间和支付方式可能调整，以现场公示为准。",
+      "status": "子璇学长等经验",
+      "applicableYear": "通用",
+      "verifiedAt": "2026-07-15",
+      "sourceTitle": "子璇学长等学生团队实地经验整理"
+    },
+    {
+      "id": "hechuan-beiyuan",
+      "name": "北苑食堂",
+      "category": "餐饮",
+      "campus": "合川校区",
+      "description": "合川校区常见食堂之一。餐饮窗口、营业时间和支付方式可能调整，以现场公示为准。",
+      "status": "子璇学长等经验",
+      "applicableYear": "通用",
+      "verifiedAt": "2026-07-15",
+      "sourceTitle": "子璇学长等学生团队实地经验整理"
+    },
+    {
+      "id": "qijiang-nanzhou",
+      "name": "南州食堂",
+      "category": "餐饮",
+      "campus": "綦江校区",
+      "description": "綦江校区常见食堂之一。餐饮窗口、营业时间和支付方式可能调整，以现场公示为准。",
+      "status": "子璇学长等经验",
+      "applicableYear": "通用",
+      "verifiedAt": "2026-07-15",
+      "sourceTitle": "子璇学长等学生团队实地经验整理"
+    },
+    {
+      "id": "qijiang-dongxi",
+      "name": "东溪食堂",
+      "category": "餐饮",
+      "campus": "綦江校区",
+      "description": "綦江校区常见食堂之一。餐饮窗口、营业时间和支付方式可能调整，以现场公示为准。",
+      "status": "子璇学长等经验",
+      "applicableYear": "通用",
+      "verifiedAt": "2026-07-15",
+      "sourceTitle": "子璇学长等学生团队实地经验整理"
+    },
+    {
+      "id": "qijiang-beidu",
+      "name": "北渡食堂",
+      "category": "餐饮",
+      "campus": "綦江校区",
+      "description": "綦江校区常见食堂之一。餐饮窗口、营业时间和支付方式可能调整，以现场公示为准。",
+      "status": "子璇学长等经验",
+      "applicableYear": "通用",
+      "verifiedAt": "2026-07-15",
+      "sourceTitle": "子璇学长等学生团队实地经验整理"
+    },
+    {
+      "id": "qijiang-youth",
+      "name": "青年食堂",
+      "category": "餐饮",
+      "campus": "綦江校区",
+      "description": "綦江校区常见食堂之一。餐饮窗口、营业时间和支付方式可能调整，以现场公示为准。",
+      "status": "子璇学长等经验",
+      "applicableYear": "通用",
+      "verifiedAt": "2026-07-15",
+      "sourceTitle": "子璇学长等学生团队实地经验整理"
+    },
+    {
+      "id": "qijiang-express",
+      "name": "綦江校区快递驿站",
+      "category": "生活服务",
+      "campus": "綦江校区",
+      "description": "常见快递通常统一进入校内快递驿站。位置、营业时间和取件规则可能调整，请以取件短信和现场公示为准。",
+      "status": "子璇学长等经验",
+      "applicableYear": "通用",
+      "verifiedAt": "2026-07-15",
+      "sourceTitle": "子璇学长等学生团队实地经验整理"
+    },
+    {
+      "id": "hechuan-express",
+      "name": "合川校区快递代收点",
+      "category": "生活服务",
+      "campus": "合川校区",
+      "description": "合川校区存在多个快递代收点；具体取件位置会因快递公司、宿舍区域和运营安排变化，请以取件短信与现场公示为准。",
+      "status": "子璇学长等经验",
+      "applicableYear": "通用",
+      "verifiedAt": "2026-07-15",
+      "sourceTitle": "子璇学长等学生团队实地经验整理"
+    }
+  ]
+}

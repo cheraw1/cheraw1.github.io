@@ -1,0 +1,35 @@
+{
+  "lastUpdated": "2026-07-28",
+  "campuses": [
+    {
+      "name": "合川校区",
+      "fullName": "重庆移通学院合川校区",
+      "address": "重庆市合川区假日大道1号",
+      "description": "重庆移通学院办学地址之一。2026年本科招生章程列明，通信与信息工程学院、智能工程学院、淬炼商学院、外国语学院、艺术传媒学院、德国工程学院新生在合川校区就读。",
+      "status": "2026官方信息",
+      "applicableYear": "2026级",
+      "verifiedAt": "2026-07-28",
+      "addressStatus": "2026官方信息",
+      "addressApplicableYear": "2026",
+      "addressSourceTitle": "重庆移通学院招生网：联系我们",
+      "addressSourceUrl": "https://www.cqytu.com/lxwm/",
+      "sourceTitle": "重庆移通学院2026年本科招生章程",
+      "sourceUrl": "https://m.cqytu.com/zhaoshenggg/2946.html"
+    },
+    {
+      "name": "綦江校区",
+      "fullName": "重庆移通学院綦江校区",
+      "address": "重庆市綦江区登瀛大道36号",
+      "description": "重庆移通学院办学地址之一。2026年本科招生章程列明，数字经济商学院、大数据学院、计算机学院、戏剧影视学院、大健康管理学院、信息安全学院新生在綦江校区就读。",
+      "status": "2026官方信息",
+      "applicableYear": "2026级",
+      "verifiedAt": "2026-07-28",
+      "addressStatus": "2026官方信息",
+      "addressApplicableYear": "2026",
+      "addressSourceTitle": "重庆移通学院招生网：联系我们",
+      "addressSourceUrl": "https://www.cqytu.com/lxwm/",
+      "sourceTitle": "重庆移通学院2026年本科招生章程",
+      "sourceUrl": "https://m.cqytu.com/zhaoshenggg/2946.html"
+    }
+  ]
+}

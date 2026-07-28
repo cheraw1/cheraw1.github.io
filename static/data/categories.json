@@ -1,0 +1,6 @@
+[
+  { "id": "registration", "name": "开学报到" },
+  { "id": "life", "name": "校园生活" },
+  { "id": "study", "name": "学习指南" },
+  { "id": "safety", "name": "安全提醒" }
+]
